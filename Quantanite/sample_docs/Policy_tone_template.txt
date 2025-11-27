@@ -1,0 +1,31 @@
+Policy: Tone & Template
+=======================
+
+Purpose:
+Provide a reusable tone guide for automated responses that keeps empathy high while staying concise.
+
+Tone Checklist:
+- Start with acknowledgement of the customer's effort or issue.
+- Mirror the urgency level but avoid exaggeration.
+- Offer one actionable next step or reassurance.
+- Close with commitment to follow-up.
+
+Template:
+1. Greeting using the customer's preferred name if supplied.
+2. Empathy sentence referencing the reported issue.
+3. Core answer with relevant policy or troubleshooting step.
+4. Next action with owner and timeline.
+5. Sign-off with the team name.
+
+Length Guidance:
+- 2 to 6 sentences max.
+- Prefer short paragraphs or bullet-equivalent sentences.
+
+Forbidden:
+- Promising refunds unless policy confirms eligibility.
+- Sharing internal tooling names.
+- Including personal agent details beyond first name + team.
+
+Version: 2024.07.10
+Owner: CX Quality
+

@@ -1,0 +1,31 @@
+SOP: Ticket Routing
+===================
+
+Purpose:
+Ensure every customer ticket is routed to the right handling lane within two minutes of intake.
+
+Workflow:
+1. Review the ticket summary for key intent words such as "refund", "invoice", "login", "outage".
+2. Extract any metadata provided by upstream systems (plan type, account age, prior escalations).
+3. Determine the core intent and map it to the approved routing table:
+   - Billing keywords -> Billing Workflow
+   - Login or authentication -> Account Workflow
+   - Service degradation, outage, latency -> Technical Workflow
+   - Abuse report, safety, TOS violation -> Moderation Workflow
+4. If multiple intents are present, pick the one with the highest risk to the customer.
+5. Assign the matching workflow queue in the CRM and set the initial SLA timer.
+6. Add a short note indicating the reasoning and any uncertainty.
+
+Routing Principles:
+- Always prioritize safety and compliance queues.
+- Use low traffic queues for medium-priority billing items whenever possible.
+- Never route moderation content to automated queues; human review required.
+
+Escalation Triggers:
+- VIP or enterprise accounts with unresolved tickets > 24h.
+- Any payment-related dispute involving regulatory bodies.
+- Systemic issues affecting 5+ customers in the same hour.
+
+Version: 2024.09.15
+Owner: Quantanite Support Ops
+

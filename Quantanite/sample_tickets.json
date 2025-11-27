@@ -1,0 +1,107 @@
+[
+  {
+    "id": "T1",
+    "customer": "Jamie Lean",
+    "channel": "email",
+    "subject": "Refund for double-charged invoice",
+    "body": "Hi team, I was billed twice for October. The portal shows two charges on the 3rd. Please refund the duplicate and confirm once sorted.",
+    "submitted_at": "2025-11-20T09:41:00Z"
+  },
+  {
+    "id": "T2",
+    "customer": "Priya Mendez",
+    "channel": "chat",
+    "subject": "API timeout impacting prod",
+    "body": "We cannot push orders through the API since 2am UTC. Requests are timing out with 504 and we already retried fallback regions. Need urgent fix.",
+    "submitted_at": "2025-11-20T10:05:00Z"
+  },
+  {
+    "id": "T3",
+    "customer": "Harper Quinn",
+    "channel": "portal",
+    "subject": "Need to update account contact email",
+    "body": "Please change the billing contact on our plan to ops@northwind.example and confirm no downtime. This is not urgent but needs to be done this week.",
+    "submitted_at": "2025-11-20T11:15:00Z"
+  },
+  {
+    "id": "T4",
+    "customer": "Luis Park",
+    "channel": "email",
+    "subject": "Chargeback follow-up",
+    "body": "Bank reversed our September payment by mistake. Can you confirm the outstanding balance and re-issue the invoice?",
+    "submitted_at": "2025-11-20T12:30:00Z"
+  },
+  {
+    "id": "T5",
+    "customer": "Nadia Bloom",
+    "channel": "chat",
+    "subject": "Login resets not sending",
+    "body": "Password reset emails never arrive, even after trying twice this morning. Please fix so I can access billing.",
+    "submitted_at": "2025-11-20T13:05:00Z"
+  },
+  {
+    "id": "T6",
+    "customer": "Arjun Patel",
+    "channel": "email",
+    "subject": "Offensive marketplace listing",
+    "body": "We found a listing that violates the moderation policy. It references hate speech in item 784122. Please remove ASAP.",
+    "submitted_at": "2025-11-20T13:45:00Z"
+  },
+  {
+    "id": "T7",
+    "customer": "Clara Rossi",
+    "channel": "phone",
+    "subject": "Need confirmation of data deletion",
+    "body": "Yesterday support said staging data was purged. Legal needs written confirmation referencing request #64219.",
+    "submitted_at": "2025-11-20T14:15:00Z"
+  },
+  {
+    "id": "T8",
+    "customer": "Marco Chen",
+    "channel": "portal",
+    "subject": "Invoice copy for audit",
+    "body": "Finance needs a PDF of April and May invoices. Please send to finance.audit@example.com.",
+    "submitted_at": "2025-11-20T15:00:00Z"
+  },
+  {
+    "id": "T9",
+    "customer": "Bianca Lee",
+    "channel": "email",
+    "subject": "Webhook retries failing",
+    "body": "Order-created webhooks have been retrying for 2 hours with HTTP 500 from your side. Need root cause and ETA.",
+    "submitted_at": "2025-11-20T15:45:00Z"
+  },
+  {
+    "id": "T10",
+    "customer": "Omar Davis",
+    "channel": "chat",
+    "subject": "New seat provisioning",
+    "body": "Can you add two analyst seats to our plan and confirm pricing stays the same? Non-urgent, just need by Friday.",
+    "submitted_at": "2025-11-20T16:20:00Z"
+  },
+  {
+    "id": "T11",
+    "customer": "Isabel Flores",
+    "channel": "email",
+    "subject": "API key exposure concern",
+    "body": "We suspect an API key was logged in plain text during support troubleshooting. Need confirmation and mitigation.",
+    "submitted_at": "2025-11-20T17:05:00Z"
+  },
+  {
+    "id": "T12",
+    "customer": "Viktor Lang",
+    "channel": "portal",
+    "subject": "Refund for unused add-on",
+    "body": "We disabled the analytics add-on before renewal yet got charged again. Please refund and confirm credit note.",
+    "submitted_at": "2025-11-20T18:00:00Z"
+  },
+  {
+    "id": "T13",
+    "customer": "Sasha Romero",
+    "channel": "email",
+    "subject": "Escalation: abusive behavior in community",
+    "body": "User 99213 is threatening other members with doxxing. Need immediate moderation action.",
+    "submitted_at": "2025-11-20T18:25:00Z"
+  }
+]
+

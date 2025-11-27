@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Policy_tone_template",
+    "source_path": "/Users/swethankreddy/Downloads/Quantanite/sample_docs/Policy_tone_template.txt",
+    "source_mtime": 1764238107.2713263,
+    "chunk_count": 3,
+    "refreshed_at": "2025-11-27T16:22:10.286201"
+  },
+  {
+    "title": "SOP_escalation",
+    "source_path": "/Users/swethankreddy/Downloads/Quantanite/sample_docs/SOP_escalation.txt",
+    "source_mtime": 1764238107.2713146,
+    "chunk_count": 3,
+    "refreshed_at": "2025-11-27T16:22:10.286270"
+  },
+  {
+    "title": "SOP_ticket_routing",
+    "source_path": "/Users/swethankreddy/Downloads/Quantanite/sample_docs/SOP_ticket_routing.txt",
+    "source_mtime": 1764238107.2713192,
+    "chunk_count": 4,
+    "refreshed_at": "2025-11-27T16:22:10.286335"
+  }
+]

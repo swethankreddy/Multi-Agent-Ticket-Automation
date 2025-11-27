@@ -1,0 +1,62 @@
+[
+  {
+    "chunk_id": "Policy_tone_template_1",
+    "doc_title": "Policy_tone_template",
+    "page": 1,
+    "text": "Policy: Tone & Template\n=======================\n\nPurpose:\nProvide a reusable tone guide for automated responses that keeps empathy high while staying concise.\n\nTone Checklist:\n- Start with acknowledgement of the customer's effort or issue.\n- Mirror the urgency level but avoid exaggeration.\n- Offer one actionable next step or reassurance.\n- Close with commitment to follow-up.\n\nTemplate:\n1. Greeting using the"
+  },
+  {
+    "chunk_id": "Policy_tone_template_2",
+    "doc_title": "Policy_tone_template",
+    "page": 2,
+    "text": "customer's preferred name if supplied.\n2. Empathy sentence referencing the reported issue.\n3. Core answer with relevant policy or troubleshooting step.\n4. Next action with owner and timeline.\n5. Sign-off with the team name.\n\nLength Guidance:\n- 2 to 6 sentences max.\n- Prefer short paragraphs or bullet-equivalent sentences.\n\nForbidden:\n- Promising refunds unless policy confirms eligibility.\n- Sharing internal tooling"
+  },
+  {
+    "chunk_id": "Policy_tone_template_3",
+    "doc_title": "Policy_tone_template",
+    "page": 3,
+    "text": "names.\n- Including personal agent details beyond first name + team.\n\nVersion: 2024.07.10\nOwner: CX Quality"
+  },
+  {
+    "chunk_id": "SOP_escalation_1",
+    "doc_title": "SOP_escalation",
+    "page": 1,
+    "text": "SOP: Escalation Handling\n========================\n\nObjective:\nProtect customers and the brand by moving high-risk issues to senior agents rapidly.\n\nEscalation Levels:\nLevel 1 (Team Lead)\n- Payment holds exceeding 48h\n- Account lockouts for verified business users\n\nLevel 2 (Specialist)\n- Data-loss or corruption signals\n- Critical outages with active incident tickets\n\nLevel 3 (Executive)\n- Legal threats, press"
+  },
+  {
+    "chunk_id": "SOP_escalation_2",
+    "doc_title": "SOP_escalation",
+    "page": 2,
+    "text": "contact, regulator outreach\n- Physical safety concerns or harassment involving staff\n\nProcedure:\n1. Confirm the ticket metadata and customer identity.\n2. Evaluate against the escalation levels.\n3. If escalation is required, tag the ticket with the level and provide a 2 sentence rationale.\n4. Notify the on-call leader through the escalation channel.\n5. Update the CRM timeline with the timestamp, handler, and expected"
+  },
+  {
+    "chunk_id": "SOP_escalation_3",
+    "doc_title": "SOP_escalation",
+    "page": 3,
+    "text": "follow-up window.\n\nCommunication Tone:\n- Direct and factual.\n- Include clear next action and owner.\n\nVersion: 2024.08.02\nOwner: Risk & Response"
+  },
+  {
+    "chunk_id": "SOP_ticket_routing_1",
+    "doc_title": "SOP_ticket_routing",
+    "page": 1,
+    "text": "SOP: Ticket Routing\n===================\n\nPurpose:\nEnsure every customer ticket is routed to the right handling lane within two minutes of intake.\n\nWorkflow:\n1. Review the ticket summary for key intent words such as \"refund\", \"invoice\", \"login\", \"outage\".\n2. Extract any metadata provided by upstream systems (plan type, account age, prior escalations).\n3. Determine the core intent and map it to the approved routing"
+  },
+  {
+    "chunk_id": "SOP_ticket_routing_2",
+    "doc_title": "SOP_ticket_routing",
+    "page": 2,
+    "text": "table:\n   - Billing keywords -> Billing Workflow\n   - Login or authentication -> Account Workflow\n   - Service degradation, outage, latency -> Technical Workflow\n   - Abuse report, safety, TOS violation -> Moderation Workflow\n4. If multiple intents are present, pick the one with the highest risk to the customer.\n5. Assign the matching workflow queue in the CRM and set the initial SLA timer.\n6. Add a short note"
+  },
+  {
+    "chunk_id": "SOP_ticket_routing_3",
+    "doc_title": "SOP_ticket_routing",
+    "page": 3,
+    "text": "indicating the reasoning and any uncertainty.\n\nRouting Principles:\n- Always prioritize safety and compliance queues.\n- Use low traffic queues for medium-priority billing items whenever possible.\n- Never route moderation content to automated queues; human review required.\n\nEscalation Triggers:\n- VIP or enterprise accounts with unresolved tickets > 24h.\n- Any payment-related dispute involving regulatory bodies.\n-"
+  },
+  {
+    "chunk_id": "SOP_ticket_routing_4",
+    "doc_title": "SOP_ticket_routing",
+    "page": 4,
+    "text": "Systemic issues affecting 5+ customers in the same hour.\n\nVersion: 2024.09.15\nOwner: Quantanite Support Ops"
+  }
+]

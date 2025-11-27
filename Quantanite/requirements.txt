@@ -1,0 +1,8 @@
+faiss-cpu
+sentence-transformers
+llama-cpp-python
+numpy
+pandas
+tqdm
+streamlit
+

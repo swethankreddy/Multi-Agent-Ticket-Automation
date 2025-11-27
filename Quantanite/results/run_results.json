@@ -1,0 +1,457 @@
+[
+  {
+    "ticket": {
+      "id": "T1",
+      "customer": "Jamie Lean",
+      "channel": "email",
+      "subject": "Refund for double-charged invoice",
+      "body": "Hi team, I was billed twice for October. The portal shows two charges on the 3rd. Please refund the duplicate and confirm once sorted.",
+      "submitted_at": "2025-11-20T09:41:00Z",
+      "special_id": "BILL-M-001-20251127"
+    },
+    "cleaned_body": "Hi team, I was billed twice for October. The portal shows two charges on the 3rd. Please refund the duplicate and confirm once sorted.",
+    "triage": {
+      "ticket_id": "BILL-M-001-20251127",
+      "category": "billing",
+      "priority": "medium",
+      "route": "auto"
+    },
+    "resolution": {
+      "responder": {
+        "ticket_id": "BILL-M-001-20251127",
+        "draft": "- response: Subject: Re: Refund for double-charged invoice\n\nDear Customer,\n\nWe apologize for the inconvenience caused by the double charge on your October invoice. This issue falls under the Billing Workflow, and we will initiate a refund for the duplicate charge. The refund process will be initiated, and you will receive a confirmation once sorted. Next action: Assign the ticket to the Billing Workflow queue in the CRM and set the initial SLA timer. Escalate to human if further clarification is needed. - Next action: Monitor ticket progress.",
+        "citations": [
+          "SOP_ticket_routing p.4",
+          "SOP_ticket_routing p.2",
+          "SOP_escalation p.3"
+        ],
+        "confidence": 0.82,
+        "llm_source": "local_llm"
+      },
+      "auditor": {
+        "pass": true,
+        "issues": [
+          "Clean"
+        ]
+      },
+      "status": "auto_send",
+      "handoff": null
+    }
+  },
+  {
+    "ticket": {
+      "id": "T2",
+      "customer": "Priya Mendez",
+      "channel": "chat",
+      "subject": "API timeout impacting prod",
+      "body": "We cannot push orders through the API since 2am UTC. Requests are timing out with 504 and we already retried fallback regions. Need urgent fix.",
+      "submitted_at": "2025-11-20T10:05:00Z",
+      "special_id": "TECH-H-002-20251127"
+    },
+    "cleaned_body": "We cannot push orders through the API since 2am UTC. Requests are timing out with 504 and we already retried fallback regions. Need urgent fix.",
+    "triage": {
+      "ticket_id": "TECH-H-002-20251127",
+      "category": "technical",
+      "priority": "high",
+      "route": "human"
+    },
+    "resolution": {
+      "status": "needs_human",
+      "reason": "manual route",
+      "handoff": {
+        "queue": "oncall-engineering-queue",
+        "priority": "high",
+        "reason": "manual_route"
+      }
+    }
+  },
+  {
+    "ticket": {
+      "id": "T3",
+      "customer": "Harper Quinn",
+      "channel": "portal",
+      "subject": "Need to update account contact email",
+      "body": "Please change the billing contact on our plan to ops@northwind.example and confirm no downtime. This is not urgent but needs to be done this week.",
+      "submitted_at": "2025-11-20T11:15:00Z",
+      "special_id": "BILL-H-003-20251127"
+    },
+    "cleaned_body": "Please change the billing contact on our plan to ops@northwind.example and confirm no downtime. This is not urgent but needs to be done this week.",
+    "triage": {
+      "ticket_id": "BILL-H-003-20251127",
+      "category": "billing",
+      "priority": "high",
+      "route": "auto"
+    },
+    "resolution": {
+      "responder": {
+        "ticket_id": "BILL-H-003-20251127",
+        "draft": "- reply: Subject: Re: Need to update account contact email\n\nBody:\n\nThank you for your request to update the billing contact email to ops@northwind.example. This request has been routed to the Account Workflow queue. The initial SLA timer has been set. Please confirm the change to ensure no downtinas occur. Next action: Confirm the email update and check for any potential downtime. Next action: Confirm the email update and check for any potential downtime.",
+        "citations": [
+          "SOP_ticket_routing p.2",
+          "SOP_ticket_routing p.4",
+          "SOP_escalation p.3"
+        ],
+        "confidence": 0.82,
+        "llm_source": "local_llm"
+      },
+      "auditor": {
+        "pass": false,
+        "issues": [
+          "Tone too long (>6 sentences)."
+        ]
+      },
+      "status": "needs_human",
+      "handoff": {
+        "queue": "billing-specialist-queue",
+        "priority": "high",
+        "reason": "auditor_block"
+      }
+    }
+  },
+  {
+    "ticket": {
+      "id": "T4",
+      "customer": "Luis Park",
+      "channel": "email",
+      "subject": "Chargeback follow-up",
+      "body": "Bank reversed our September payment by mistake. Can you confirm the outstanding balance and re-issue the invoice?",
+      "submitted_at": "2025-11-20T12:30:00Z",
+      "special_id": "BILL-L-004-20251127"
+    },
+    "cleaned_body": "Bank reversed our September payment by mistake. Can you confirm the outstanding balance and re-issue the invoice?",
+    "triage": {
+      "ticket_id": "BILL-L-004-20251127",
+      "category": "billing",
+      "priority": "low",
+      "route": "auto"
+    },
+    "resolution": {
+      "responder": {
+        "ticket_id": "BILL-L-004-20251127",
+        "draft": "reply: Dear customer,\n\nWe apologize for the bank reversal error. Our records show an outstanding balance of $X. We will re-issue the invoice promptly. Next action: Assign this ticket to the Billing Workflow queue in the CRM and set an initial SLA timer.\n\nBest,\nQuantanite Support\n\nnext action: Assign ticket to Billing Workflow queue in CRM and set initial SLA timer.",
+        "citations": [
+          "SOP_ticket_routing p.4",
+          "SOP_escalation p.3",
+          "SOP_ticket_routing p.2"
+        ],
+        "confidence": 0.82,
+        "llm_source": "local_llm"
+      },
+      "auditor": {
+        "pass": true,
+        "issues": [
+          "Clean"
+        ]
+      },
+      "status": "auto_send",
+      "handoff": null
+    }
+  },
+  {
+    "ticket": {
+      "id": "T5",
+      "customer": "Nadia Bloom",
+      "channel": "chat",
+      "subject": "Login resets not sending",
+      "body": "Password reset emails never arrive, even after trying twice this morning. Please fix so I can access billing.",
+      "submitted_at": "2025-11-20T13:05:00Z",
+      "special_id": "BILL-M-005-20251127"
+    },
+    "cleaned_body": "Password reset emails never arrive, even after trying twice this morning. Please fix so I can access billing.",
+    "triage": {
+      "ticket_id": "BILL-M-005-20251127",
+      "category": "billing",
+      "priority": "medium",
+      "route": "auto"
+    },
+    "resolution": {
+      "responder": {
+        "ticket_id": "BILL-M-005-20251127",
+        "draft": "===\nSubject: Login Reset Issue - Account Workflow\n\nDear Customer,\n\nWe apologize for the inconvenience you're experiencing with password reset emails not arriving. This issue has been escalated to our Account Workflow queue, prioritizing your access to billing. Initial SLA timer set. Next action: Escalate ticket to the Account Workflow queue. Source: SOP_ticket_routing, page 3. Next action: Monitor ticket status for any escalation triggers.",
+        "citations": [
+          "SOP_ticket_routing p.2",
+          "SOP_ticket_routing p.4",
+          "SOP_ticket_routing p.3"
+        ],
+        "confidence": 0.82,
+        "llm_source": "local_llm"
+      },
+      "auditor": {
+        "pass": true,
+        "issues": [
+          "Clean"
+        ]
+      },
+      "status": "auto_send",
+      "handoff": null
+    }
+  },
+  {
+    "ticket": {
+      "id": "T6",
+      "customer": "Arjun Patel",
+      "channel": "email",
+      "subject": "Offensive marketplace listing",
+      "body": "We found a listing that violates the moderation policy. It references hate speech in item 784122. Please remove ASAP.",
+      "submitted_at": "2025-11-20T13:45:00Z",
+      "special_id": "MOD-M-006-20251127"
+    },
+    "cleaned_body": "We found a listing that violates the moderation policy. It references hate speech in item 784122. Please remove ASAP.",
+    "triage": {
+      "ticket_id": "MOD-M-006-20251127",
+      "category": "moderation",
+      "priority": "medium",
+      "route": "human"
+    },
+    "resolution": {
+      "status": "needs_human",
+      "reason": "manual route",
+      "handoff": {
+        "queue": "trust-and-safety-queue",
+        "priority": "medium",
+        "reason": "manual_route"
+      }
+    }
+  },
+  {
+    "ticket": {
+      "id": "T7",
+      "customer": "Clara Rossi",
+      "channel": "phone",
+      "subject": "Need confirmation of data deletion",
+      "body": "Yesterday support said staging data was purged. Legal needs written confirmation referencing request #64219.",
+      "submitted_at": "2025-11-20T14:15:00Z",
+      "special_id": "OTH-L-007-20251127"
+    },
+    "cleaned_body": "Yesterday support said staging data was purged. Legal needs written confirmation referencing request #64219.",
+    "triage": {
+      "ticket_id": "OTH-L-007-20251127",
+      "category": "other",
+      "priority": "low",
+      "route": "human"
+    },
+    "resolution": {
+      "status": "needs_human",
+      "reason": "manual route",
+      "handoff": {
+        "queue": "general-support-queue",
+        "priority": "low",
+        "reason": "manual_route"
+      }
+    }
+  },
+  {
+    "ticket": {
+      "id": "T8",
+      "customer": "Marco Chen",
+      "channel": "portal",
+      "subject": "Invoice copy for audit",
+      "body": "Finance needs a PDF of April and May invoices. Please send to finance.audit@example.com.",
+      "submitted_at": "2025-11-20T15:00:00Z",
+      "special_id": "BILL-M-008-20251127"
+    },
+    "cleaned_body": "Finance needs a PDF of April and May invoices. Please send to finance.audit@example.com.",
+    "triage": {
+      "ticket_id": "BILL-M-008-20251127",
+      "category": "billing",
+      "priority": "medium",
+      "route": "auto"
+    },
+    "resolution": {
+      "responder": {
+        "ticket_id": "BILL-M-008-20251127",
+        "draft": "Ticket:\nSubject: Invoice copy for audit\nBody: Finance needs a PDF of April and May invoices. Please send to finance.audit@example.com.\\n\\n\n===\nI understand the urgency of providing the April and May invoices for the audit. As per our SOP, I will promptly compile the requested documents and send them to finance.audit@example.com.\n\nNext action: The document preparation will commence immediately, and I will ensure the email is sent within the next 2 hours.\n\nBest regards,\nQuantanite Support Team\n\nNext action: Escalate to human if unable to retrieve the invoices promptly.",
+        "citations": [
+          "Policy_tone_template p.3",
+          "Policy_tone_template p.2",
+          "SOP_ticket_routing p.4"
+        ],
+        "confidence": 0.82,
+        "llm_source": "local_llm"
+      },
+      "auditor": {
+        "pass": false,
+        "issues": [
+          "Tone too long (>6 sentences)."
+        ]
+      },
+      "status": "needs_human",
+      "handoff": {
+        "queue": "billing-specialist-queue",
+        "priority": "medium",
+        "reason": "auditor_block"
+      }
+    }
+  },
+  {
+    "ticket": {
+      "id": "T9",
+      "customer": "Bianca Lee",
+      "channel": "email",
+      "subject": "Webhook retries failing",
+      "body": "Order-created webhooks have been retrying for 2 hours with HTTP 500 from your side. Need root cause and ETA.",
+      "submitted_at": "2025-11-20T15:45:00Z",
+      "special_id": "TECH-L-009-20251127"
+    },
+    "cleaned_body": "Order-created webhooks have been retrying for 2 hours with HTTP 500 from your side. Need root cause and ETA.",
+    "triage": {
+      "ticket_id": "TECH-L-009-20251127",
+      "category": "technical",
+      "priority": "low",
+      "route": "auto"
+    },
+    "resolution": {
+      "responder": {
+        "ticket_id": "TECH-L-009-20251127",
+        "draft": "- response: Subject: Urgent: Webhook retries failing - Root Cause and ETA\n\nDear Team,\n\nWe have identified a systemic issue affecting multiple customers, as indicated by the order-created webhooks retrying for 2 hours with HTTP 500 errors. This issue requires immediate attention and escalation to Level 2 (Specialist) due to its potential impact on data integrity and service availability.\n\nNext action: Escalate this issue to the Specialist team for further investigation and resolution.\n\nOwner: Specialist Team\n\nSources:\n- SOP_ticket_routing (page 4)\n- SOP_escalation (page 3)\n- SOP_escalation (page 1)\n\nEscalate to human if unable to provide a root cause or estimated time to resolution.\n\nBest,\n[Your Name]\nQuantanite Assistant\n\nNext action: Escalate to Specialist Team.\n\nOwner: Specialist Team\n\nSources:\n- SOP_ticket_routing (page 4)\n- SOP_escalation (",
+        "citations": [
+          "SOP_ticket_routing p.4",
+          "SOP_escalation p.3",
+          "SOP_escalation p.1"
+        ],
+        "confidence": 0.82,
+        "llm_source": "local_llm"
+      },
+      "auditor": {
+        "pass": true,
+        "issues": [
+          "Clean"
+        ]
+      },
+      "status": "auto_send",
+      "handoff": null
+    }
+  },
+  {
+    "ticket": {
+      "id": "T10",
+      "customer": "Omar Davis",
+      "channel": "chat",
+      "subject": "New seat provisioning",
+      "body": "Can you add two analyst seats to our plan and confirm pricing stays the same? Non-urgent, just need by Friday.",
+      "submitted_at": "2025-11-20T16:20:00Z",
+      "special_id": "OTH-H-010-20251127"
+    },
+    "cleaned_body": "Can you add two analyst seats to our plan and confirm pricing stays the same? Non-urgent, just need by Friday.",
+    "triage": {
+      "ticket_id": "OTH-H-010-20251127",
+      "category": "other",
+      "priority": "high",
+      "route": "human"
+    },
+    "resolution": {
+      "status": "needs_human",
+      "reason": "manual route",
+      "handoff": {
+        "queue": "general-support-queue",
+        "priority": "high",
+        "reason": "manual_route"
+      }
+    }
+  },
+  {
+    "ticket": {
+      "id": "T11",
+      "customer": "Isabel Flores",
+      "channel": "email",
+      "subject": "API key exposure concern",
+      "body": "We suspect an API key was logged in plain text during support troubleshooting. Need confirmation and mitigation.",
+      "submitted_at": "2025-11-20T17:05:00Z",
+      "special_id": "TECH-L-011-20251127"
+    },
+    "cleaned_body": "We suspect an API key was logged in plain text during support troubleshooting. Need confirmation and mitigation.",
+    "triage": {
+      "ticket_id": "TECH-L-011-20251127",
+      "category": "technical",
+      "priority": "low",
+      "route": "auto"
+    },
+    "resolution": {
+      "responder": {
+        "ticket_id": "TECH-L-011-20251127",
+        "draft": "- Response:\n\nAs a valued customer, we understand your concern regarding the potential exposure of an API key. We take such matters seriously and are committed to addressing them promptly. Our initial step is to verify the incident by reviewing the support logs. If an API key was indeed exposed, we will immediately revoke the compromised key and issue a new one to ensure your data remains secure. Please escalate this issue to our Risk & Response team by replying to this ticket. Best regards,\nCX Quality Support Team\n\nNext action: Escalate to Risk & Response, Timeline: Within 24 hours.",
+        "citations": [
+          "Policy_tone_template p.2",
+          "SOP_escalation p.3",
+          "Policy_tone_template p.3"
+        ],
+        "confidence": 0.82,
+        "llm_source": "local_llm"
+      },
+      "auditor": {
+        "pass": true,
+        "issues": [
+          "Clean"
+        ]
+      },
+      "status": "auto_send",
+      "handoff": null
+    }
+  },
+  {
+    "ticket": {
+      "id": "T12",
+      "customer": "Viktor Lang",
+      "channel": "portal",
+      "subject": "Refund for unused add-on",
+      "body": "We disabled the analytics add-on before renewal yet got charged again. Please refund and confirm credit note.",
+      "submitted_at": "2025-11-20T18:00:00Z",
+      "special_id": "BILL-M-012-20251127"
+    },
+    "cleaned_body": "We disabled the analytics add-on before renewal yet got charged again. Please refund and confirm credit note.",
+    "triage": {
+      "ticket_id": "BILL-M-012-20251127",
+      "category": "billing",
+      "priority": "medium",
+      "route": "auto"
+    },
+    "resolution": {
+      "responder": {
+        "ticket_id": "BILL-M-012-20251127",
+        "draft": "- response: Dear Customer,\n\n\nWe apologize for the inconvenience caused by the analytics add-on charge. Upon reviewing your case, it appears to align with multiple systemic issues reported earlier. I will escalate this to our Risk & Response team for a thorough investigation. Next action: Escalate to Risk & Response, with a follow-up within 24 hours. Best regards,\n\nQuantanite Support Team\n\n\nSource: SOP_ticket_routing, SOP_escalation\n\n\nNext action: Escalate to Risk & Response, with a follow-up within 24 hours. Next action: Escalate to Risk & Response, with a follow-up within 24 hours.",
+        "citations": [
+          "SOP_ticket_routing p.4",
+          "SOP_escalation p.3",
+          "Policy_tone_template p.2"
+        ],
+        "confidence": 0.82,
+        "llm_source": "local_llm"
+      },
+      "auditor": {
+        "pass": true,
+        "issues": [
+          "Clean"
+        ]
+      },
+      "status": "auto_send",
+      "handoff": null
+    }
+  },
+  {
+    "ticket": {
+      "id": "T13",
+      "customer": "Sasha Romero",
+      "channel": "email",
+      "subject": "Escalation: abusive behavior in community",
+      "body": "User 99213 is threatening other members with doxxing. Need immediate moderation action.",
+      "submitted_at": "2025-11-20T18:25:00Z",
+      "special_id": "OTH-L-013-20251127"
+    },
+    "cleaned_body": "User 99213 is threatening other members with doxxing. Need immediate moderation action.",
+    "triage": {
+      "ticket_id": "OTH-L-013-20251127",
+      "category": "other",
+      "priority": "low",
+      "route": "human"
+    },
+    "resolution": {
+      "status": "needs_human",
+      "reason": "manual route",
+      "handoff": {
+        "queue": "general-support-queue",
+        "priority": "low",
+        "reason": "manual_route"
+      }
+    }
+  }
+]

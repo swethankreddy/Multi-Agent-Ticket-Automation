@@ -1,0 +1,33 @@
+SOP: Escalation Handling
+========================
+
+Objective:
+Protect customers and the brand by moving high-risk issues to senior agents rapidly.
+
+Escalation Levels:
+Level 1 (Team Lead)
+- Payment holds exceeding 48h
+- Account lockouts for verified business users
+
+Level 2 (Specialist)
+- Data-loss or corruption signals
+- Critical outages with active incident tickets
+
+Level 3 (Executive)
+- Legal threats, press contact, regulator outreach
+- Physical safety concerns or harassment involving staff
+
+Procedure:
+1. Confirm the ticket metadata and customer identity.
+2. Evaluate against the escalation levels.
+3. If escalation is required, tag the ticket with the level and provide a 2 sentence rationale.
+4. Notify the on-call leader through the escalation channel.
+5. Update the CRM timeline with the timestamp, handler, and expected follow-up window.
+
+Communication Tone:
+- Direct and factual.
+- Include clear next action and owner.
+
+Version: 2024.08.02
+Owner: Risk & Response
+
